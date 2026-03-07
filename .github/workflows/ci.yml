@@ -67,6 +67,6 @@ jobs:
 
       # Paso 5: Compilar el proyecto (si usas un empaquetador como Webpack o cualquier otra herramienta) 
 
-      - name: Build project 
+      - name: ChatShop 
 
-        run: npm run build  # Si tienes configurado el proceso de compilación 
+        run: npm run CatShop  # Si tienes configurado el proceso de compilación 
